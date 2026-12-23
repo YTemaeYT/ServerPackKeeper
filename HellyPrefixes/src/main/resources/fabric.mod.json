@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hellyprefixes",
+  "version": "${version}",
+  "name": "HellyPrefixes",
+  "description": "Client-side local text and rank label replacement for Minecraft 1.21.4.",
+  "authors": ["YTemaeYT"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.ytemaeyt.hellyprefixes.HellyPrefixesClient"]
+  },
+  "mixins": ["hellyprefixes.mixins.json"],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
